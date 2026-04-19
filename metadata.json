@@ -1,0 +1,8 @@
+{
+  "name": "nano.hstsol.com",
+  "description": "A drop-in voice-activated AI widget powered by Gemini Nano (Chrome Built-in AI). A button that appears automatically in the bottom-right corner of any webpage. \"Login Nano\" (or a similar trigger). A description file (documentation) explaining how to implement it. Gemini Nano (local Chrome AI), Web Speech API, Web Audio API. * To make it a \"library,\" I need to encapsulate the entire logic (HTML, CSS, JS) into a single JavaScript file.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
