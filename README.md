@@ -53,4 +53,4 @@ Since Gemini Nano runs locally, user voice data and AI prompts never leave the d
 
 ---
 
-*Note: This is an experimental library based on the early Prompt API in Chrome. API signatures may change as the specification evolves.*
+*Note: This is an experimental library based on the early developments. API signatures may change as the specification evolves.*
